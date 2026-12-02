@@ -1,5 +1,7 @@
 # 🌾 Agricultural IoT RAG System
 
+**Read online:** [adam-bouafia.github.io/agricultural-iot-rag](https://adam-bouafia.github.io/agricultural-iot-rag/)
+
 > A production-ready agricultural IoT system with RAG (Retrieval-Augmented Generation) capabilities built with Go. Combines real-time sensor data with AI-powered decision support for smart farming.
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
